@@ -1,5 +1,5 @@
 """Configuración compartida del Monitor de Temperatura.
-Cuando pases a la red de Cisco / equipos reales, solo cambia SERVIDOR_IP."""
+Cuando pasesemos a la red de Cisco / equipos reales, solo cambia SERVIDOR_IP."""
 
 SERVIDOR_IP = "127.0.0.1"   # IP del servidor (ej. 192.168.20.10 en la subred de servidores)
 ESCUCHA_IP = "0.0.0.0"      # el servidor escucha en todas sus interfaces
